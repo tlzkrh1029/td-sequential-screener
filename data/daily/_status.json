@@ -1,79 +1,15 @@
 {
- "fetchedAt": "2026-12-02T21:43:38.871Z",
- "lastClosedDay": "2026-12-01",
+ "fetchedAt": "2026-12-04T01:13:57.712Z",
+ "lastClosedDay": "2026-12-03",
  "mode": "full",
  "loggedIn": false,
- "seconds": 284,
+ "seconds": 399,
  "total": 563,
  "ok": 563,
  "removed": 0,
  "pruneRefused": 0,
  "failed": [],
  "revised": [
-  {
-   "id": "CRYPTO:XRPUSD",
-   "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:SOLUSD",
-   "changed": 0,
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:LINKUSD",
-   "changed": 1,
-   "first": "2026-11-30"
-  },
-  {
-   "id": "CRYPTO:SHIBUSD",
-   "changed": 0,
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:STXSUSD",
-   "changed": 1,
-   "first": "2026-11-29"
-  },
-  {
-   "id": "CRYPTO:TRUMPOFUSD",
-   "changed": 0,
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:GRASS2USD",
-   "changed": 1,
-   "first": "2026-11-30"
-  },
-  {
-   "id": "CRYPTO:FFUSD",
-   "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:GNOUSD",
-   "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:LUNCUSD",
-   "changed": 0,
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:NFTUSD",
-   "changed": 1,
-   "first": "2026-11-29"
-  },
-  {
-   "id": "CRYPTO:USELESSUSD",
-   "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
-  },
   {
    "id": "CRYPTO:CHZUSD",
    "changed": 1,
@@ -83,30 +19,12 @@
   {
    "id": "CRYPTO:IMXUSD",
    "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:BATUSD",
-   "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:GLMUSD",
-   "changed": 2,
-   "first": "2026-11-27"
+   "first": "2026-11-30"
   },
   {
    "id": "CRYPTO:SKRSUSD",
    "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:QUACUSD",
-   "changed": 1,
-   "first": "2026-11-28"
+   "first": "2026-11-29"
   },
   {
    "id": "CRYPTO:CHIPUSUSD",
@@ -114,26 +32,36 @@
    "first": "2026-11-29"
   },
   {
-   "id": "CRYPTO:WALRUSD",
+   "id": "CRYPTO:WUSD",
    "changed": 1,
-   "first": "2026-11-29"
-  },
-  {
-   "id": "CRYPTO:GASUSD",
-   "changed": 2,
-   "first": "2026-11-26",
-   "weeks": 1
+   "first": "2026-11-30"
   },
   {
    "id": "CRYPTO:COWUSD",
+   "changed": 1,
+   "first": "2026-12-01"
+  },
+  {
+   "id": "CRYPTO:BERAUSD",
    "changed": 1,
    "first": "2026-11-30",
    "months": 1
   },
   {
-   "id": "CRYPTO:CFGUSD",
-   "changed": 0,
-   "weeks": 1
+   "id": "CRYPTO:ZILUSD",
+   "changed": 1,
+   "first": "2026-11-30",
+   "months": 1
+  },
+  {
+   "id": "CRYPTO:ELFUSD",
+   "changed": 1,
+   "first": "2026-12-01"
+  },
+  {
+   "id": "CRYPTO:IDUSD",
+   "changed": 1,
+   "first": "2026-12-01"
   },
   {
    "id": "CRYPTO:HOLOWUSD",
@@ -141,14 +69,14 @@
    "first": "2026-11-30"
   },
   {
-   "id": "CRYPTO:PCIUSD",
+   "id": "CRYPTO:WINUSD",
    "changed": 1,
-   "first": "2026-11-30"
+   "first": "2026-12-01"
   },
   {
-   "id": "CRYPTO:BFCUSD",
+   "id": "CRYPTO:RVNUSD",
    "changed": 1,
-   "first": "2026-11-30"
+   "first": "2026-12-01"
   },
   {
    "id": "CRYPTO:OCEANUSD",
@@ -156,37 +84,29 @@
    "first": "2026-11-30"
   },
   {
-   "id": "CRYPTO:MANTRAUSD",
-   "changed": 1,
-   "first": "2026-11-29"
+   "id": "CRYPTO:KNCUSD",
+   "changed": 2,
+   "first": "2026-11-30"
   },
   {
-   "id": "CRYPTO:WOOUSD",
+   "id": "CRYPTO:AIGENUSD",
    "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
+   "first": "2026-12-01"
   },
   {
-   "id": "CRYPTO:MOVRUSD",
+   "id": "CRYPTO:TOKAMAKUSD",
    "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:INITUSD",
-   "changed": 5,
-   "first": "2026-11-24"
-  },
-  {
-   "id": "CRYPTO:BREVUSD",
-   "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
+   "first": "2026-12-01"
   },
   {
    "id": "CRYPTO:ACEFUSD",
-   "changed": 0,
-   "months": 1
+   "changed": 1,
+   "first": "2026-11-30"
+  },
+  {
+   "id": "CRYPTO:STGUSD",
+   "changed": 1,
+   "first": "2026-12-01"
   },
   {
    "id": "CRYPTO:DKAUSD",
@@ -194,36 +114,24 @@
    "first": "2026-11-29"
   },
   {
-   "id": "CRYPTO:QKCUSD",
+   "id": "CRYPTO:METAUSD",
    "changed": 1,
-   "first": "2026-11-29"
+   "first": "2026-12-01"
   },
   {
-   "id": "CRYPTO:SOPHOUSD",
+   "id": "CRYPTO:HEIUSD",
    "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
+   "first": "2026-12-01"
   },
   {
-   "id": "CRYPTO:MAVEUSD",
+   "id": "CRYPTO:THENUSD",
    "changed": 1,
-   "first": "2026-11-29"
+   "first": "2026-12-01"
   },
   {
-   "id": "CRYPTO:TLMUSD",
+   "id": "CRYPTO:THQUSD",
    "changed": 1,
-   "first": "2026-11-30",
-   "months": 1
-  },
-  {
-   "id": "CRYPTO:AVAILUSD",
-   "changed": 1,
-   "first": "2026-11-28"
-  },
-  {
-   "id": "CRYPTO:MBXUSD",
-   "changed": 1,
-   "first": "2026-11-30"
+   "first": "2026-12-01"
   },
   {
    "id": "CRYPTO:STOSTUSD",
@@ -231,9 +139,14 @@
    "first": "2026-11-30"
   },
   {
-   "id": "CRYPTO:TREEHUSD",
+   "id": "CRYPTO:DNTUSD",
    "changed": 1,
-   "first": "2026-11-29"
+   "first": "2026-12-01"
+  },
+  {
+   "id": "CRYPTO:QUICKSUSD",
+   "changed": 1,
+   "first": "2026-12-01"
   },
   {
    "id": "CRYPTO:DAOUSD",
@@ -246,24 +159,19 @@
    "first": "2026-11-30"
   },
   {
-   "id": "CRYPTO:XPLAUSD",
+   "id": "CRYPTO:PORTOUSD",
    "changed": 1,
-   "first": "2026-11-30"
+   "first": "2026-12-01"
   },
   {
-   "id": "CRYPTO:SWAPUSD",
+   "id": "CRYPTO:ALPINEUSD",
    "changed": 1,
-   "first": "2026-11-30"
+   "first": "2026-12-01"
   },
   {
-   "id": "CRYPTO:RSS3USD",
+   "id": "CRYPTO:ADPUSD",
    "changed": 1,
-   "first": "2026-11-30"
-  },
-  {
-   "id": "CRYPTO:LWAUSD",
-   "changed": 1,
-   "first": "2026-11-30"
+   "first": "2026-12-01"
   }
  ],
  "oddRanges": [
