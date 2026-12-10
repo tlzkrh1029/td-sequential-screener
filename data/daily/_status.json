@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-09T11:40:46.434Z",
- "lastClosedDay": "2026-12-08",
+ "fetchedAt": "2026-12-10T14:35:52.311Z",
+ "lastClosedDay": "2026-12-09",
  "mode": "full",
  "loggedIn": false,
- "seconds": 489,
+ "seconds": 222,
  "total": 563,
  "ok": 563,
  "removed": 0,
@@ -12,38 +12,32 @@
  "revised": [
   {
    "id": "CRYPTO:XRPUSD",
-   "changed": 0,
-   "months": 1,
+   "changed": 1,
+   "first": "2026-12-08",
    "weeks": 1
   },
   {
    "id": "CRYPTO:LINKUSD",
-   "changed": 0,
-   "weeks": 1
-  },
-  {
-   "id": "CRYPTO:JSTUSD",
-   "changed": 3,
-   "first": "2026-11-29"
-  },
-  {
-   "id": "CRYPTO:NEXOUSD",
    "changed": 1,
-   "first": "2026-12-04"
+   "first": "2026-12-08"
   },
   {
-   "id": "CRYPTO:ETHFIUSD",
+   "id": "CRYPTO:TRUMPOFUSD",
    "changed": 1,
-   "first": "2026-12-04"
+   "first": "2026-12-08"
   },
   {
    "id": "CRYPTO:FFUSD",
-   "changed": 5,
-   "first": "2026-12-02",
-   "weeks": 1
+   "changed": 1,
+   "first": "2026-12-08"
   },
   {
    "id": "CRYPTO:GNOUSD",
+   "changed": 1,
+   "first": "2026-12-08"
+  },
+  {
+   "id": "CRYPTO:LUNCUSD",
    "changed": 1,
    "first": "2026-12-06"
   },
@@ -53,29 +47,18 @@
    "first": "2026-12-03"
   },
   {
-   "id": "CRYPTO:TWTUSD",
+   "id": "CRYPTO:ZAMAUSD",
    "changed": 1,
-   "first": "2026-12-04"
-  },
-  {
-   "id": "CRYPTO:KMNOUSD",
-   "changed": 1,
-   "first": "2026-12-06"
-  },
-  {
-   "id": "CRYPTO:CHZUSD",
-   "changed": 3,
    "first": "2026-12-03"
   },
   {
    "id": "CRYPTO:IMXUSD",
-   "changed": 3,
-   "first": "2026-12-02",
-   "weeks": 1
+   "changed": 1,
+   "first": "2026-12-08"
   },
   {
    "id": "CRYPTO:BATUSD",
-   "changed": 3,
+   "changed": 6,
    "first": "2026-12-01",
    "weeks": 1
   },
@@ -85,30 +68,34 @@
    "first": "2026-12-07"
   },
   {
-   "id": "CRYPTO:ATHAEUSD",
+   "id": "CRYPTO:GLMUSD",
    "changed": 1,
-   "first": "2026-12-05"
-  },
-  {
-   "id": "CRYPTO:AWEUSD",
-   "changed": 1,
-   "first": "2026-12-05"
+   "first": "2026-12-08"
   },
   {
    "id": "CRYPTO:SKRSUSD",
-   "changed": 0,
-   "weeks": 1
-  },
-  {
-   "id": "CRYPTO:PEAQUSD",
    "changed": 1,
-   "first": "2026-12-06"
+   "first": "2026-12-08"
   },
   {
    "id": "CRYPTO:WUSD",
-   "changed": 2,
-   "first": "2026-12-03",
-   "weeks": 1
+   "changed": 4,
+   "first": "2026-12-02"
+  },
+  {
+   "id": "CRYPTO:GASUSD",
+   "changed": 1,
+   "first": "2026-12-08"
+  },
+  {
+   "id": "CRYPTO:COWUSD",
+   "changed": 1,
+   "first": "2026-12-08"
+  },
+  {
+   "id": "CRYPTO:RIFUSD",
+   "changed": 1,
+   "first": "2026-12-08"
   },
   {
    "id": "CRYPTO:O1USD",
@@ -117,9 +104,8 @@
   },
   {
    "id": "CRYPTO:BERAUSD",
-   "changed": 4,
-   "first": "2026-12-02",
-   "weeks": 1
+   "changed": 1,
+   "first": "2026-12-08"
   },
   {
    "id": "CRYPTO:DATANUSD",
@@ -128,13 +114,8 @@
   },
   {
    "id": "CRYPTO:ZILUSD",
-   "changed": 0,
-   "weeks": 1
-  },
-  {
-   "id": "CRYPTO:XPRUSD",
    "changed": 1,
-   "first": "2026-12-02"
+   "first": "2026-12-08"
   },
   {
    "id": "CRYPTO:PHAUSD",
@@ -142,56 +123,45 @@
    "first": "2026-12-04"
   },
   {
-   "id": "CRYPTO:CFGUSD",
-   "changed": 3,
-   "first": "2026-12-03",
-   "weeks": 1
-  },
-  {
-   "id": "CRYPTO:POLYXUSD",
-   "changed": 1,
-   "first": "2026-12-06"
-  },
-  {
-   "id": "CRYPTO:XVGUSD",
-   "changed": 2,
-   "first": "2026-12-03"
-  },
-  {
    "id": "CRYPTO:WINUSD",
-   "changed": 1,
+   "changed": 2,
    "first": "2026-12-06",
    "weeks": 1
   },
   {
-   "id": "CRYPTO:KNCUSD",
-   "changed": 2,
-   "first": "2026-12-06"
-  },
-  {
-   "id": "CRYPTO:ICNTUSD",
+   "id": "CRYPTO:ME2USD",
    "changed": 1,
-   "first": "2026-11-30"
+   "first": "2026-12-08"
   },
   {
-   "id": "CRYPTO:INITUSD",
-   "changed": 3,
-   "first": "2026-12-03"
+   "id": "CRYPTO:KNCUSD",
+   "changed": 1,
+   "first": "2026-12-08"
+  },
+  {
+   "id": "CRYPTO:WOOUSD",
+   "changed": 1,
+   "first": "2026-12-08"
   },
   {
    "id": "CRYPTO:BREVUSD",
-   "changed": 2,
-   "first": "2026-12-06"
+   "changed": 1,
+   "first": "2026-12-08"
   },
   {
-   "id": "CRYPTO:GAMEBUSD",
-   "changed": 2,
-   "first": "2026-12-06"
+   "id": "CRYPTO:ACEFUSD",
+   "changed": 1,
+   "first": "2026-12-08"
+  },
+  {
+   "id": "CRYPTO:ROBOTOUSD",
+   "changed": 1,
+   "first": "2026-12-08"
   },
   {
    "id": "CRYPTO:SOPHOUSD",
    "changed": 1,
-   "first": "2026-12-06"
+   "first": "2026-12-08"
   },
   {
    "id": "CRYPTO:LAYERSUSD",
@@ -199,34 +169,34 @@
    "first": "2026-12-05"
   },
   {
-   "id": "CRYPTO:PORTAL3USD",
+   "id": "CRYPTO:RAREUSD",
    "changed": 1,
-   "first": "2026-12-04"
+   "first": "2026-12-08"
   },
   {
-   "id": "CRYPTO:ACTIUSD",
+   "id": "CRYPTO:ERACUSD",
+   "changed": 1,
+   "first": "2026-12-08"
+  },
+  {
+   "id": "CRYPTO:NEWTUSD",
+   "changed": 1,
+   "first": "2026-12-08"
+  },
+  {
+   "id": "CRYPTO:PSGUSD",
+   "changed": 1,
+   "first": "2026-12-08"
+  },
+  {
+   "id": "CRYPTO:DAOUSD",
+   "changed": 1,
+   "first": "2026-12-08"
+  },
+  {
+   "id": "CRYPTO:SUNDOGUSD",
    "changed": 1,
    "first": "2026-12-06"
-  },
-  {
-   "id": "CRYPTO:QUICKSUSD",
-   "changed": 1,
-   "first": "2026-12-06"
-  },
-  {
-   "id": "CRYPTO:TURTLE2USD",
-   "changed": 1,
-   "first": "2026-12-07"
-  },
-  {
-   "id": "CRYPTO:HFTUSD",
-   "changed": 1,
-   "first": "2026-12-07"
-  },
-  {
-   "id": "CRYPTO:ADPUSD",
-   "changed": 1,
-   "first": "2026-12-07"
   }
  ],
  "oddRanges": [
