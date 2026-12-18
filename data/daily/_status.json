@@ -1,12 +1,12 @@
 {
- "fetchedAt": "2026-12-17T06:07:05.119Z",
- "lastClosedDay": "2026-12-16",
+ "fetchedAt": "2026-12-18T05:36:56.917Z",
+ "lastClosedDay": "2026-12-17",
  "mode": "full",
  "loggedIn": false,
- "seconds": 281,
- "total": 568,
- "ok": 568,
- "removed": 0,
+ "seconds": 264,
+ "total": 569,
+ "ok": 569,
+ "removed": 4,
  "pruneRefused": 0,
  "failed": [],
  "revised": [
@@ -31,12 +31,12 @@
    "weeks": 1
   },
   {
-   "id": "CRYPTO:IMXUSD",
+   "id": "CRYPTO:ZKSYUSD",
    "changed": 1,
    "first": "2026-12-13"
   },
   {
-   "id": "CRYPTO:ZKSYUSD",
+   "id": "CRYPTO:IMXUSD",
    "changed": 1,
    "first": "2026-12-13"
   }
