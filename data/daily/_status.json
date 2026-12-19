@@ -1,46 +1,15 @@
 {
- "fetchedAt": "2026-12-18T05:36:56.917Z",
- "lastClosedDay": "2026-12-17",
+ "fetchedAt": "2026-12-19T05:27:27.789Z",
+ "lastClosedDay": "2026-12-18",
  "mode": "full",
  "loggedIn": false,
- "seconds": 264,
+ "seconds": 281,
  "total": 569,
  "ok": 569,
- "removed": 4,
+ "removed": 0,
  "pruneRefused": 0,
  "failed": [],
- "revised": [
-  {
-   "id": "CRYPTO:CROUSD",
-   "changed": 0,
-   "weeks": 1
-  },
-  {
-   "id": "CRYPTO:PIEVERSEUSD",
-   "changed": 1,
-   "first": "2026-12-12"
-  },
-  {
-   "id": "CRYPTO:BTTUSD",
-   "changed": 1,
-   "first": "2026-12-13"
-  },
-  {
-   "id": "CRYPTO:FLOKIUSD",
-   "changed": 0,
-   "weeks": 1
-  },
-  {
-   "id": "CRYPTO:ZKSYUSD",
-   "changed": 1,
-   "first": "2026-12-13"
-  },
-  {
-   "id": "CRYPTO:IMXUSD",
-   "changed": 1,
-   "first": "2026-12-13"
-  }
- ],
+ "revised": [],
  "oddRanges": [
   {
    "id": "CRYPTO:MONADUSD",
